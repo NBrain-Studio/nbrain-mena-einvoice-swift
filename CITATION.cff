@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use nbrain-mena-einvoice-swift in research or production systems, please cite it as below."
+type: software
+title: "nbrain-mena-einvoice-swift: Zero-Dependency Swift Package for MENA E-Invoicing"
+abstract: "Zero-dependency Swift 5.9+ SPM library for iOS, macOS, and Linux implementing Saudi ZATCA TLV QR, UAE TRN, Bahrain 10% VAT, and pure-Swift SHA-256."
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/NBrain-Studio/nbrain-mena-einvoice-swift"
+url: "https://nbra.in/"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain AI Research Lab (nbra.in) & Helwan International Technological University (HITU)"
+    website: "https://nadeembadr.com/about/"
+keywords:
+  - "swift"
+  - "spm"
+  - "ios"
+  - "zatca"
+  - "mena-einvoicing"
+  - "nbrain"
+  - "nadeem-badr"
+references:
+  - type: article
+    title: "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture"
+    doi: "10.5281/zenodo.24876434"
+    authors:
+      - family-names: "Badr El-Din"
+        given-names: "Nadeem Mohamed"
+        orcid: "https://orcid.org/0009-0005-5836-2631"
